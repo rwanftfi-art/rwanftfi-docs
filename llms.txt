@@ -59,7 +59,7 @@ Audit (public): https://skynet.certik.com/projects/rwanftfi
 ## Roadmap & resources
 
 - [Roadmap](https://whitepaper.rwanftfi.com/en/roadmap): Quarter-by-quarter milestones from Q2 2026 through 2028, with completed, in-progress, and planned items.
-- [Corporate Structure](https://whitepaper.rwanftfi.com/en/corporate-structure): RWANFTFI Corporation (Panama, technology) and NFT FI Corporation (BVI, commercial operations); public disclosure and the compliance framework.
+- [Corporate Structure](https://whitepaper.rwanftfi.com/en/corporate-structure): RWANFTFI Corporation (Panama, registration number 155774978: technology, product development, operation of the main NFT platform, commercial operations, product distribution, Membership sales and renewals, platform balances, smart contracts, and withdrawals) and NFT FI Corporation (BVI, registration number 2191681: marketing tools and solutions and operation of the Leader Dashboard; no commercial operations related to the main platform's products, no distribution of those products, no Membership sales, and no reward payouts); registration details for both entities, public disclosure, and the compliance framework.
 - [Intellectual Property](https://whitepaper.rwanftfi.com/en/intellectual-property): The RWANFT word mark, UKIPO case number UK00004369823, the live registry record, and the brandbook.
 - [Legal & Compliance](https://whitepaper.rwanftfi.com/en/legal): NFT Purchase and Use Agreement, digital-access-product description, FinPro positions, the debit card's own legal documents, eligibility, and user responsibility.
 - [Partnerships](https://whitepaper.rwanftfi.com/en/partnerships): Current integrations, partnership categories, and status definitions.
