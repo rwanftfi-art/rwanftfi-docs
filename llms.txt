@@ -50,7 +50,7 @@ Audit (public): https://skynet.certik.com/projects/rwanftfi
 
 - [Smart Contract Architecture](https://whitepaper.rwanftfi.com/en/architecture): EIP-2535 Diamond architecture with eight functional facets, separate NFT and reserve contracts, upgradeability matrix, the DAO contract and roles, and the balance schema.
 - [Contract Parameters](https://whitepaper.rwanftfi.com/en/contract-parameters): Current on-chain values, permitted ranges, function status, immutable constants, and the parameter change log of executed DAO votes.
-- [Security & Audit](https://whitepaper.rwanftfi.com/en/security): CertiK review (final report dated 28 April 2026) and bug bounty, four layers of account security, account recovery via DAO, AML screening, private messaging, and the official domains.
+- [Security & Audit](https://whitepaper.rwanftfi.com/en/security): CertiK review (final report dated 28 April 2026), four layers of account security, account recovery via DAO, AML screening, private messaging, and the official domains.
 
 ## Governance
 
