@@ -8,7 +8,7 @@ Application: https://app.rwanftfi.com
 FinPro: https://rwafinpro.com
 Debit cards: https://rwanftcards.com
 Official contract addresses: https://app.rwanftfi.com/smart-contracts
-Audit (public): https://skynet.certik.com/projects/rwanftfi
+Audit report: https://whitepaper.rwanftfi.com/en/security
 
 ## Core concepts
 
